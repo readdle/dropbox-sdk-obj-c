@@ -16,6 +16,9 @@
 
 #import "DBSDKReachability.h"
 
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
+
 #pragma mark IPv6 Support
 // DBSDKReachability fully support IPv6.  For full details, see ReadMe.md.
 
@@ -200,3 +203,5 @@ If the target host is reachable and no connection is required then we'll assume 
 }
 
 @end
+
+#pragma clang diagnostic pop

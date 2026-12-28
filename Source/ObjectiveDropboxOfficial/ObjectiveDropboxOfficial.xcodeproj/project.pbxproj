@@ -190,8 +190,6 @@
 		F2AB345F1E89DF0C004F6379 /* DBAppClient.m in Sources */ = {isa = PBXBuildFile; fileRef = F2AB345D1E89DF0C004F6379 /* DBAppClient.m */; };
 		F2C187EB1E6666C30042ABE6 /* ObjectiveDropboxOfficial.h in Headers */ = {isa = PBXBuildFile; fileRef = F2C187E91E6666A50042ABE6 /* ObjectiveDropboxOfficial.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		F2C187EC1E6666C30042ABE6 /* ObjectiveDropboxOfficial.h in Headers */ = {isa = PBXBuildFile; fileRef = F2C187E91E6666A50042ABE6 /* ObjectiveDropboxOfficial.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		F2C59AF51E9C033400E8D2E6 /* DBSDKSystem.h in Headers */ = {isa = PBXBuildFile; fileRef = F2C59AF41E9C033400E8D2E6 /* DBSDKSystem.h */; };
-		F2C59AF61E9C033400E8D2E6 /* DBSDKSystem.h in Headers */ = {isa = PBXBuildFile; fileRef = F2C59AF41E9C033400E8D2E6 /* DBSDKSystem.h */; };
 		F2C59AF81E9C2C9600E8D2E6 /* DBOAuthMobileManager-iOS.h in Headers */ = {isa = PBXBuildFile; fileRef = F2C59AF71E9C2C9600E8D2E6 /* DBOAuthMobileManager-iOS.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		F2C59AFA1E9C2CAF00E8D2E6 /* DBOAuthMobileManager-iOS.m in Sources */ = {isa = PBXBuildFile; fileRef = F2C59AF91E9C2CAF00E8D2E6 /* DBOAuthMobileManager-iOS.m */; };
 		F2C59AFD1E9C2EFC00E8D2E6 /* DBOAuthManager+Protected.h in Headers */ = {isa = PBXBuildFile; fileRef = F2C59AFC1E9C2EFC00E8D2E6 /* DBOAuthManager+Protected.h */; };
@@ -1550,7 +1548,6 @@
 		F2AB345D1E89DF0C004F6379 /* DBAppClient.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DBAppClient.m; sourceTree = "<group>"; };
 		F2C187E91E6666A50042ABE6 /* ObjectiveDropboxOfficial.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ObjectiveDropboxOfficial.h; sourceTree = "<group>"; };
 		F2C187EA1E6666A50042ABE6 /* ObjectiveDropboxOfficialLib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ObjectiveDropboxOfficialLib.h; sourceTree = "<group>"; };
-		F2C59AF41E9C033400E8D2E6 /* DBSDKSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DBSDKSystem.h; sourceTree = "<group>"; };
 		F2C59AF71E9C2C9600E8D2E6 /* DBOAuthMobileManager-iOS.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DBOAuthMobileManager-iOS.h"; sourceTree = "<group>"; };
 		F2C59AF91E9C2CAF00E8D2E6 /* DBOAuthMobileManager-iOS.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "DBOAuthMobileManager-iOS.m"; sourceTree = "<group>"; };
 		F2C59AFC1E9C2EFC00E8D2E6 /* DBOAuthManager+Protected.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DBOAuthManager+Protected.h"; sourceTree = "<group>"; };
@@ -2458,7 +2455,6 @@
 			isa = PBXGroup;
 			children = (
 				F2A2CE801E562817001D8449 /* DBChunkInputStream.h */,
-				F2C59AF41E9C033400E8D2E6 /* DBSDKSystem.h */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -4052,7 +4048,6 @@
 				BF33F93624873F12001F4072 /* DBOAuthUtils.h in Headers */,
 				BF33F92E24873F12001F4072 /* DBOAuthPKCESession.h in Headers */,
 				BF33F93924873F3E001F4072 /* DBScopeRequest+Protected.h in Headers */,
-				F2C59AF51E9C033400E8D2E6 /* DBSDKSystem.h in Headers */,
 				F2C59AFD1E9C2EFC00E8D2E6 /* DBOAuthManager+Protected.h in Headers */,
 				F2A2CE8C1E5628D3001D8449 /* DBClientsManager+Protected.h in Headers */,
 				F2A2CE821E5628A8001D8449 /* DBDelegate.h in Headers */,
@@ -4684,7 +4679,6 @@
 				BF6162C62491A29F004E34B7 /* DBURLSessionTaskWithTokenRefresh.h in Headers */,
 				63FB27AA22BDD97A0062BA22 /* DBSDKImports-iOS.h in Headers */,
 				F2C59AFE1E9C2EFC00E8D2E6 /* DBOAuthManager+Protected.h in Headers */,
-				F2C59AF61E9C033400E8D2E6 /* DBSDKSystem.h in Headers */,
 				F2A2CE8D1E5628F1001D8449 /* DBClientsManager+Protected.h in Headers */,
 				F2A2CE8E1E5628F4001D8449 /* DBDelegate.h in Headers */,
 				F2A2CE8F1E5628F6001D8449 /* DBHandlerTypesInternal.h in Headers */,
@@ -5039,7 +5033,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				MACOSX_DEPLOYMENT_TARGET = 10.10;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -5094,7 +5088,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				MACOSX_DEPLOYMENT_TARGET = 10.10;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
@@ -5123,7 +5117,7 @@
 				GCC_WARN_SHADOW = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Platform/ObjectiveDropboxOfficial_iOS/Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
 				PRODUCT_BUNDLE_IDENTIFIER = com.dropbox.ObjectiveDropboxOfficial;
@@ -5151,7 +5145,7 @@
 				GCC_WARN_SHADOW = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Platform/ObjectiveDropboxOfficial_iOS/Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
 				PRODUCT_BUNDLE_IDENTIFIER = com.dropbox.ObjectiveDropboxOfficial;
